@@ -1,0 +1,5 @@
+Recreates the Pizza Tower movement (Peppino Only) In minecraft, currently 1.20.1 and 1.21.1
+
+New Additions that differ from the base Pizza Tower are:
+
+Drifting Like a Car, Mach 4 breakables only, Body slam which is mach 4 adjacent, Uppercut keeps momentum in the air only for crossing gaps (similar to that pizza tower 3d fangame), No breakdance, Mach swimming (Like the coopdx pasta castle mod, except you need to hold the mach run button for that) Horror mobs arent safe! (Peppino will kill them no matter how hard they try to resist damage, Peppino doesnt use vanilla damage.), No speed cap toggle in config!, Combo meter is OFF by default, the ability to add any block to the mach 3 and mach 4 breakable blocks, speedometer, uncapped speed (very broken, mach 4 block breakable will not register most of the time, along with your chunks), Unbalanced for this realm! (On purpose, cannot balance a character not made for this world without making them extremely different), Parry instant death! (/kill will do nothing.. i hope, not like this could work in multiplayer anyways it might break)
